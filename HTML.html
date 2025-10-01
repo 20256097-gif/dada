@@ -1,144 +1,82 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Quiz Form</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Layout Example</title>
   <style>
-    body {
+    /* Container */
+    .container {
+      width: 1200px;
+      margin: 0 auto;
       font-family: Arial, sans-serif;
-      background: #f8f9fa;
-      margin: 20px;
     }
-    form {
-      background: #fff;
-      padding: 20px;
-      border: 1px solid #ddd;
-      border-radius: 8px;
-      max-width: 500px;
-      margin: auto;
-    }
-    h2 {
+
+    /* Header */
+    .header {
+      background-color: #ccc;
       text-align: center;
-      margin-bottom: 15px;
+      padding: 20px;
     }
-    .question {
-      margin-bottom: 15px;
+
+    /* Body Content Layout */
+    .body-content {
+      display: flex;
     }
-    label {
-      display: block;
-      margin-bottom: 6px;
-      font-weight: bold;
+
+    .left {
+      width: 200px;
+      background-color: #e0e0e0;
+      padding: 20px;
+      text-align: center;
     }
-    input[type="text"], select {
-      width: 100%;
-      padding: 8px;
-      border: 1px solid #ccc;
-      border-radius: 5px;
+
+    .center {
+      width: 680px;
+      background-color: #f8f8f8;
+      padding: 20px;
     }
-    button {
-      display: block;
-      width: 100%;
-      padding: 10px;
-      background: #007bff;
-      color: #fff;
-      border: none;
-      border-radius: 5px;
-      font-size: 16px;
-      cursor: pointer;
+
+    .right {
+      width: 200px;
+      background-color: #e0e0e0;
+      padding: 20px;
+      text-align: center;
     }
-    button:hover {
-      background: #0056b3;
+
+    /* Footer */
+    .footer {
+      background-color: #999;
+      text-align: center;
+      padding: 20px;
     }
   </style>
 </head>
 <body>
-  <form>
-    <h2>Simple Quiz</h2>
-
-    <div class="question">
-      <label>What is the capital of the Philippines?</label>
-      <input type="text" placeholder="Answer" required>
+  <div class="container">
+    <!-- Header -->
+    <div class="header">
+      <h1>Header Section</h1>
     </div>
 
-    <div class="question">
-      <label>What is 25+25?</label>
-      <input type="text" placeholder="Answer" required>
+    <!-- Body Content -->
+    <div class="body-content">
+      <div class="left">
+        <p>Navigation Links</p>
+      </div>
+      <div class="center">
+        <h2>Main Content</h2>
+        <p>This is where the article or main text will go.</p>
+      </div>
+      <div class="right">
+        <p>Sidebar Widgets</p>
+      </div>
     </div>
 
-    <div class="question">
-      <label>Who is the president of the Philippines?</label>
-      <input type="text" placeholder="Answer" required>
+    <!-- Footer -->
+    <div class="footer">
+      <p>Footer Section</p>
     </div>
-
-    <div class="question">
-      <label>What is 90x85?</label>
-      <input type="text" placeholder="Answer" required>
-    </div>
-
-    <div class="question">
-      <label>Choose Course</label>
-      <select>
-        <option>BSIT</option>
-        <option>BSCS</option>
-        <option>BSCODE</option>
-      </select>
-    </div>
-
-    <div class="question">
-      <label>What is the capital of Japan?</label>
-      <input type="radio" name="japan"> Tokyo <br>
-      <input type="radio" name="japan"> Manila <br>
-      <input type="radio" name="japan"> USA
-    </div>
-
-    <div class="question">
-      <label>What is 90+20?</label>
-      <input type="radio" name="math1"> 100 <br>
-      <input type="radio" name="math1"> 150 <br>
-      <input type="radio" name="math1"> 110
-    </div>
-
-    <div class="question">
-      <label>What is your age?</label>
-      <input type="radio" name="age"> 25 <br>
-      <input type="radio" name="age"> 30 <br>
-      <input type="radio" name="age"> 20
-    </div>
-
-    <div class="question">
-      <label>What is 25+25?</label>
-      <input type="checkbox"> 40
-      <input type="checkbox"> 60
-      <input type="checkbox"> 78
-      <input type="checkbox"> 50
-    </div>
-
-    <div class="question">
-      <label>What is 85+15?</label>
-      <input type="checkbox"> 45
-      <input type="checkbox"> 100
-      <input type="checkbox"> 64
-      <input type="checkbox"> 90
-    </div>
-
-    <div class="question">
-      <label>Who is Marcos?</label>
-      <input type="checkbox"> Killer
-      <input type="checkbox"> President
-      <input type="checkbox"> Alien
-      <input type="checkbox"> Monkey
-    </div>
-
-    <div class="question">
-      <label>Who is LeBron James?</label>
-      <input type="checkbox"> NBA Player
-      <input type="checkbox"> Aura
-      <input type="checkbox"> Swimmer
-      <input type="checkbox"> Athlete
-    </div>
-
-    <button type="submit">Submit</button>
-  </form>
+  </div>
 </body>
 </html>
